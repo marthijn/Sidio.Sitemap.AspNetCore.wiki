@@ -12,8 +12,7 @@ builder.Services
 ```diff
 public class SitemapController : Controller
 {
--   public ActionResult Index()
-+   public IActionResult Index()
+    public ActionResult Index()
     {
         List<SitemapNode> nodes = new List<SitemapNode>
         {
