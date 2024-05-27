@@ -1,5 +1,13 @@
 As of 2024, the package [SimpleMvcSitemap](https://github.com/uhaciogullari/SimpleMvcSitemap) seems no longer maintained. This guide provides steps to migrate from that package to _Sidio.Sitemap.AspNetCore_.
 
+# Prerequisite
+Other than _SimpleMvcSitemap_, _Sidio.Sitemap.AspNetCore_ uses dependency injection to resolve the necessary services to generate sitemaps. Ensure the following dependencies are registered:
+```csharp
+builder.Services
+    .AddHttpContextAccessor()
+    .AddDefaultSitemapServices<HttpContextBaseUrlProvider>();
+```
+
 # Sitemap
 ```diff
 public class SitemapController : Controller
