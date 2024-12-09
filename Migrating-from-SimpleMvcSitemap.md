@@ -56,7 +56,10 @@ _todo_
 _Not supported_
 
 # XSL Style Sheets
-_Not supported_
+A stylesheet can be provided by using:
+```csharp
+var sitemap = new Sitemap(nodes, "my-stylesheet.xslt");
+```
 
 # Custom base URL
 _todo_
